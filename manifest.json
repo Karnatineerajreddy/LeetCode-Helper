@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Leetcode Helper.AI",
+  "version": "1.0",
+  "description": "Show hints and solutions while solving LeetCode problems.",
+  "action": {
+    "default_popup": "LeetcodeHelper.html"
+  },
+  "permissions": ["tabs", "activeTab"],
+  "host_permissions": ["https://leetcode.com/*"]
+}
