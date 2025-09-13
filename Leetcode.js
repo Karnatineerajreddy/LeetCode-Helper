@@ -62,9 +62,6 @@ document.getElementById("getHelpBtn").addEventListener("click",async()=>{
       addURl.textContent = "💡 Youtube Link";
         addURl.href = ans.link;
         addURl.target="__blank";
-
-        // Corrected: You must append the new element to an existing element in the DOM,
-        // such as 'add2' or another parent element, not 'document'.
         add2.appendChild(addURl);
     // document.querySelector(".question").appendChild(add);
 
